@@ -1,9 +1,9 @@
 ## Justin Lapoirie
 
-3rd Year Computer Science / Cyber Security student at California State University San Marcos
+4th Year Computer Science / Cyber Security student at California State University San Marcos
 
 ### Expertise
-- Languages/scripting experience: Python, Java, C/C++, HTML, SQL, Unix
+- Languages/scripting experience: Python, Java, C/C++, F#, regex, HTML/CSS, SQL, Unix
 - Tools experience: nmap, wireshark, burp suite, John The Ripper, Metasploitable Framework, etc
 
 ### Interests
